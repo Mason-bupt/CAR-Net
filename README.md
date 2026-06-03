@@ -21,17 +21,6 @@ Each sample directory contains one `sample.json` file:
 annotations/<intention>/<sample_id>/sample.json
 ```
 
-The current release contains 642 annotated samples:
-
-| Intention | Samples |
-| --- | ---: |
-| changing left lane | 127 |
-| changing right lane | 125 |
-| going straight | 257 |
-| turning left | 67 |
-| turning right | 66 |
-| **Total** | **642** |
-
 ## Annotation Format
 
 Each `sample.json` contains two fields:
