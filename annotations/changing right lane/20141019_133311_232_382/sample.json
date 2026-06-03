@@ -1,0 +1,4 @@
+{
+  "explanation": "The vehicle travels on a two-lane road through a mountainous, forested area under clear skies. A large tanker truck is initially visible ahead on the right, then moves into the left lane and passes the ego vehicle. The road curves slightly, with no intersections, traffic lights, or signs visible. Other distant vehicles are present, and the landscape includes rocky hillsides and trees.",
+  "reason": "the right lane offers a clearer path"
+}

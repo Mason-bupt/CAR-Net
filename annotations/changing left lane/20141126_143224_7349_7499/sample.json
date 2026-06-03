@@ -1,0 +1,4 @@
+{
+  "explanation": "A multi-lane highway with clear weather, where the ego vehicle follows two cars ahead. A silver sedan merges from the left lane into the ego vehicle's lane, creating a potential interaction. The road has visible lane markings, and the scene includes distant vehicles and roadside vegetation.",
+  "reason": "the left lane is clear"
+}

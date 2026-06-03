@@ -1,0 +1,4 @@
+{
+  "explanation": "A multi-lane highway scene under clear skies, with the ego vehicle following a dark SUV in the same lane. A white sedan is visible in the adjacent right lane. The road has clear lane markings, and distant vehicles are present in both directions. A large power transmission tower stands on the right side of the road. The scene shows steady forward motion with no immediate intersections, traffic lights, or signs visible.",
+  "reason": "the vehicle is following the lead car"
+}

@@ -1,0 +1,4 @@
+{
+  "explanation": "A multi-lane highway scene with clear weather, showing the ego vehicle following two large trucks in the same lane. A red car is visible in the left adjacent lane, and a white pickup truck enters from the left and moves forward in the left lane. The road has white lane markings, and trees line both sides. The timestamp progresses from 09:47:51 to 09:47:56.",
+  "reason": "the driver needs to pass a slower vehicle"
+}

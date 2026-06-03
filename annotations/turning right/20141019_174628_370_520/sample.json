@@ -1,0 +1,4 @@
+{
+  "explanation": "The vehicle travels along a two-lane road with visible lane markings, flanked by trees and parked cars on the right. A 'Do Not Pass' sign is present on the right side of the road. The road appears to curve slightly to the left ahead, and there are no other moving vehicles or traffic lights visible in the immediate vicinity. The scene is well-lit, suggesting daytime conditions.",
+  "reason": "the road geometry requires a right turn"
+}

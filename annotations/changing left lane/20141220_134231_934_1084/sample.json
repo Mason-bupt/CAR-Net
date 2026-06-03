@@ -1,0 +1,4 @@
+{
+  "explanation": "The vehicle is driving on a multi-lane highway under overcast skies, with moderate traffic in adjacent lanes. The road has clear lane markings, and there are no visible intersections, traffic lights, or signs. Surrounding vehicles maintain consistent positions relative to the ego vehicle, and the road geometry remains straight with no immediate obstacles or changes in direction.",
+  "reason": "the left lane is clear"
+}

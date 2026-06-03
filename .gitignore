@@ -2,28 +2,28 @@
 __pycache__/
 .ipynb_checkpoints/
 
-# Raw frame datasets
-going straight/
-changing left lane/
-changing right lane/
-turning left/
-turning right/
+# Raw frame datasets at repository root
+/going straight/
+/changing left lane/
+/changing right lane/
+/turning left/
+/turning right/
 
 # Large/reference artifacts
 *.pdf
 
 # Generated experiment outputs
-stage1_5fps_test/
-stage1_full_outputs_5fps/
-stage1_full_outputs_test/
-stage1_outputs/
-stage1_temporal_explanation_experiment_outputs/
-stage1_temporal_explanation_test_outputs/
-stage2_outputs/
-stage3_explanation_reason_outputs/
-stage3_explanation_reason_outputs_backup_*/
-stage3_intention_*_outputs/
-stage3_no_clear_frame_test_outputs/
-stage3_outputs/
-stage3_outputs_test/
-stage3_reassign_test_outputs/
+/stage1_5fps_test/
+/stage1_full_outputs_5fps/
+/stage1_full_outputs_test/
+/stage1_outputs/
+/stage1_temporal_explanation_experiment_outputs/
+/stage1_temporal_explanation_test_outputs/
+/stage2_outputs/
+/stage3_explanation_reason_outputs/
+/stage3_explanation_reason_outputs_backup_*/
+/stage3_intention_*_outputs/
+/stage3_no_clear_frame_test_outputs/
+/stage3_outputs/
+/stage3_outputs_test/
+/stage3_reassign_test_outputs/
