@@ -1,0 +1,43 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the road geometry requires a turn",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [],
+    "required_any": [
+      [
+        {
+          "state": "true",
+          "condition": {
+            "fact": "road_geometry",
+            "op": "in",
+            "value": [
+              "left_curve",
+              "right_curve",
+              "turn_required_unspecified"
+            ]
+          },
+          "observed": "left_curve"
+        },
+        {
+          "state": "unknown",
+          "condition": {
+            "fact": "lane_marking_direction",
+            "op": "in",
+            "value": [
+              "left",
+              "right"
+            ]
+          },
+          "observed": "unknown"
+        }
+      ]
+    ]
+  },
+  "sample_id": "20141019_085226_506_656",
+  "category": "turning left",
+  "original_reason": "the road geometry requires a turn",
+  "facts_path": "visual_facts/20141019_085226_506_656/facts.json"
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "20141220_134935_1335_1485",
+  "facts": {
+    "sample_observability": {
+      "value": "adequate",
+      "note": "Clear highway scene with consistent visibility across frames"
+    },
+    "road_type": {
+      "value": "highway",
+      "note": "Multi-lane divided road with overpass and highway signage"
+    },
+    "intersection_visible": {
+      "value": false,
+      "note": "No intersections visible, only highway infrastructure"
+    },
+    "intersection_approach_state": {
+      "value": "not_observed",
+      "note": "No intersections present to approach"
+    },
+    "road_geometry": {
+      "value": "straight",
+      "note": "Road extends straight ahead without visible curves"
+    },
+    "forward_lane_continues": {
+      "value": true,
+      "note": "Current lane clearly continues forward"
+    },
+    "current_lane_visibility": {
+      "value": "adequate",
+      "note": "Current lane fully visible and unobstructed"
+    },
+    "left_lane_visibility": {
+      "value": "adequate",
+      "note": "Left lane clearly visible adjacent to current lane"
+    },
+    "right_lane_visibility": {
+      "value": "adequate",
+      "note": "Right lane clearly visible adjacent to current lane"
+    },
+    "current_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in current lane"
+    },
+    "left_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in left lane"
+    },
+    "right_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in right lane"
+    },
+    "current_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in current lane"
+    },
+    "left_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in left lane"
+    },
+    "right_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in right lane"
+    },
+    "lane_marking_direction": {
+      "value": "straight",
+      "note": "Lane markings indicate straight travel"
+    },
+    "left_turn_lane_visible": {
+      "value": false,
+      "note": "No dedicated left-turn lane visible"
+    },
+    "right_turn_lane_visible": {
+      "value": false,
+      "note": "No dedicated right-turn lane visible"
+    },
+    "traffic_light_visible": {
+      "value": false,
+      "note": "No traffic lights visible on highway"
+    },
+    "traffic_light_state": {
+      "value": "unknown",
+      "note": "No traffic lights visible"
+    },
+    "traffic_light_transition": {
+      "value": "none_observed",
+      "note": "No traffic lights present to observe transitions"
+    },
+    "left_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No left-turn arrows visible"
+    },
+    "right_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No right-turn arrows visible"
+    },
+    "stop_sign_visible": {
+      "value": false,
+      "note": "No stop signs visible on highway"
+    },
+    "stop_sign_approach_state": {
+      "value": "not_observed",
+      "note": "No stop signs present to approach"
+    },
+    "exit_sign_side": {
+      "value": "right",
+      "note": "Right-side exit sign visible for San Bruno Avenue"
+    },
+    "exit_ramp_side": {
+      "value": "right",
+      "note": "Right-side exit ramp visible"
+    },
+    "exit_approach_state": {
+      "value": "approaching",
+      "note": "Approaching right-side exit ramp"
+    },
+    "front_vehicle_present": {
+      "value": false,
+      "note": "No vehicle directly ahead in current lane"
+    },
+    "front_vehicle_relative_motion": {
+      "value": "unknown",
+      "note": "No front vehicle present"
+    },
+    "front_vehicle_motion_state": {
+      "value": "unknown",
+      "note": "No front vehicle present"
+    },
+    "left_lane_flow_relative_to_current": {
+      "value": "similar",
+      "note": "Left lane traffic moving at similar speed"
+    },
+    "right_lane_flow_relative_to_current": {
+      "value": "similar",
+      "note": "Right lane traffic moving at similar speed"
+    },
+    "traffic_flow_state": {
+      "value": "steady",
+      "note": "Consistent traffic flow without stop-and-go"
+    },
+    "crosswalk_pedestrians_present": {
+      "value": false,
+      "note": "No crosswalks or pedestrians visible"
+    },
+    "merging_traffic_side": {
+      "value": "none",
+      "note": "No merging traffic observed"
+    }
+  },
+  "normalization_changes": [
+    "intersection_visible: string false -> boolean false",
+    "forward_lane_continues: string true -> boolean true",
+    "left_turn_lane_visible: string false -> boolean false",
+    "right_turn_lane_visible: string false -> boolean false",
+    "traffic_light_visible: string false -> boolean false",
+    "stop_sign_visible: string false -> boolean false",
+    "front_vehicle_present: string false -> boolean false",
+    "crosswalk_pedestrians_present: string false -> boolean false"
+  ],
+  "status": "complete"
+}

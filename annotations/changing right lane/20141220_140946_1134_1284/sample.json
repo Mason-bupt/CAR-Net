@@ -1,4 +1,4 @@
 {
   "explanation": "The vehicle is driving on a two-lane urban street with parked cars on both sides, moving forward through a sequence of frames. A large truck is initially visible on the right, then moves out of the frame as the vehicle progresses. The road has lane markings, and there are other vehicles ahead in the same lane. The scene includes trees, buildings, and a distant intersection with traffic lights that appear green. The vehicle maintains a steady forward motion without significant changes in speed or direction.",
-  "reason": "the right lane offers a clearer path"
+  "reason": "the right lane is clear"
 }

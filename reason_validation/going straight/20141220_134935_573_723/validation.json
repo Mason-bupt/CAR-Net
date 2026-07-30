@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the lane markings indicate a straight path",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "lane_marking_direction",
+          "op": "eq",
+          "value": "straight"
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_134935_573_723",
+  "category": "going straight",
+  "original_reason": "the lane markings indicate a straight path",
+  "facts_path": "visual_facts/20141220_134935_573_723/facts.json"
+}

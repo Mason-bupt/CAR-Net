@@ -1,0 +1,38 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the driver is avoiding a slow vehicle",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "front_vehicle_present",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "front_vehicle_relative_motion",
+          "op": "in",
+          "value": [
+            "slower",
+            "stopped"
+          ]
+        },
+        "observed": "similar"
+      }
+    ],
+    "required_any": []
+  },
+  "proxy_definition": "A slower or stopped lead vehicle is visible and at least one adjacent lane is visibly usable.",
+  "sample_id": "20141220_133125_268_391",
+  "category": "changing right lane",
+  "original_reason": "the driver is avoiding a slow vehicle",
+  "facts_path": "visual_facts/20141220_133125_268_391/facts.json"
+}

@@ -1,0 +1,38 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "traffic is merging from the left",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "merging_traffic_side",
+          "op": "eq",
+          "value": "right"
+        },
+        "observed": "none"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "merging_traffic_side",
+          "op": "in",
+          "value": [
+            "left",
+            "both"
+          ]
+        },
+        "observed": "none"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_164457_1302_1452",
+  "category": "changing right lane",
+  "original_reason": "traffic is merging from the left",
+  "facts_path": "visual_facts/20141220_164457_1302_1452/facts.json"
+}

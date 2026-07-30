@@ -1,0 +1,26 @@
+{
+  "verdict": "fail",
+  "code": "explicit_contradiction",
+  "reason": "the traffic conditions allow for forward movement",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "traffic_light_state",
+          "op": "eq",
+          "value": "red"
+        },
+        "observed": "red"
+      }
+    ],
+    "required_all": [],
+    "required_any": []
+  },
+  "proxy_definition": "The current lane is adequately visible and unobstructed; no driver goal is inferred.",
+  "sample_id": "20141025_142326_883_1033",
+  "category": "going straight",
+  "original_reason": "the traffic conditions allow for forward movement",
+  "facts_path": "visual_facts/20141025_142326_883_1033/facts.json"
+}

@@ -1,0 +1,38 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the left-turn arrow is green",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_turn_arrow_state",
+          "op": "in",
+          "value": [
+            "red",
+            "yellow"
+          ]
+        },
+        "observed": "green"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_turn_arrow_state",
+          "op": "eq",
+          "value": "green"
+        },
+        "observed": "green"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141105_155848_594_744",
+  "category": "turning left",
+  "original_reason": "the left-turn arrow is green",
+  "facts_path": "visual_facts/20141105_155848_594_744/facts.json"
+}

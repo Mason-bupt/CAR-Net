@@ -1,0 +1,65 @@
+{
+  "verdict": "abstain",
+  "code": "required_evidence_unknown",
+  "reason": "the driver is approaching a right-turn intersection",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "intersection_visible",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "intersection_approach_state",
+          "op": "eq",
+          "value": "approaching"
+        },
+        "observed": "approaching"
+      }
+    ],
+    "required_any": [
+      [
+        {
+          "state": "false",
+          "condition": {
+            "fact": "lane_marking_direction",
+            "op": "eq",
+            "value": "right"
+          },
+          "observed": "none"
+        },
+        {
+          "state": "unknown",
+          "condition": {
+            "fact": "right_turn_lane_visible",
+            "op": "eq",
+            "value": true
+          },
+          "observed": "unknown"
+        },
+        {
+          "state": "false",
+          "condition": {
+            "fact": "road_geometry",
+            "op": "eq",
+            "value": "right_curve"
+          },
+          "observed": "turn_required_unspecified"
+        }
+      ]
+    ]
+  },
+  "proxy_definition": "An intersection is being approached and a right-turn road cue is visible.",
+  "sample_id": "20141025_141321_448_598",
+  "category": "turning right",
+  "original_reason": "the driver is approaching a right-turn intersection",
+  "facts_path": "visual_facts/20141025_141321_448_598/facts.json"
+}

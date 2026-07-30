@@ -1,4 +1,4 @@
 {
   "explanation": "The vehicle is traveling on a multi-lane highway under overcast skies, with a blue car in the right lane and a black SUV in the left lane. A green highway sign is visible on the right, and the road ahead is clear with no immediate intersections or traffic lights. The scene shows steady forward motion with consistent lane markings and surrounding vehicles maintaining their positions relative to the ego vehicle.",
-  "reason": "the right lane offers a clearer path"
+  "reason": "the right lane is clear"
 }

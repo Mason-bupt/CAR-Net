@@ -1,0 +1,68 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the right lane is clear",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "right_lane_obstacle_level",
+          "op": "in",
+          "value": [
+            "low",
+            "high"
+          ]
+        },
+        "observed": "none"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "right_lane_traffic_density",
+          "op": "eq",
+          "value": "high"
+        },
+        "observed": "medium"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "right_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "right_lane_obstacle_level",
+          "op": "eq",
+          "value": "none"
+        },
+        "observed": "none"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "right_lane_traffic_density",
+          "op": "in",
+          "value": [
+            "none",
+            "low"
+          ]
+        },
+        "observed": "medium"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_134432_131_279",
+  "category": "changing right lane",
+  "original_reason": "the right lane is clear",
+  "facts_path": "visual_facts/20141220_134432_131_279/facts.json"
+}

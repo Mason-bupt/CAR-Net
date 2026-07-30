@@ -1,0 +1,68 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the left lane is clear",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_obstacle_level",
+          "op": "in",
+          "value": [
+            "low",
+            "high"
+          ]
+        },
+        "observed": "none"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_traffic_density",
+          "op": "eq",
+          "value": "high"
+        },
+        "observed": "low"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_lane_obstacle_level",
+          "op": "eq",
+          "value": "none"
+        },
+        "observed": "none"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_lane_traffic_density",
+          "op": "in",
+          "value": [
+            "none",
+            "low"
+          ]
+        },
+        "observed": "low"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141102_102507_551_701",
+  "category": "changing left lane",
+  "original_reason": "the left lane is clear",
+  "facts_path": "visual_facts/20141102_102507_551_701/facts.json"
+}

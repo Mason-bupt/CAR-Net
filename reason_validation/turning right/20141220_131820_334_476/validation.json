@@ -1,0 +1,35 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the lane markings indicate a right turn",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "lane_marking_direction",
+          "op": "eq",
+          "value": "left"
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "lane_marking_direction",
+          "op": "eq",
+          "value": "right"
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_131820_334_476",
+  "category": "turning right",
+  "original_reason": "the lane markings indicate a right turn",
+  "facts_path": "visual_facts/20141220_131820_334_476/facts.json"
+}

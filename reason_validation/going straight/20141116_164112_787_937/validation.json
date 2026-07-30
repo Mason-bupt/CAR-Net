@@ -1,0 +1,25 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the road geometry is straight",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "eq",
+          "value": "straight"
+        },
+        "observed": "right_curve"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141116_164112_787_937",
+  "category": "going straight",
+  "original_reason": "the road geometry is straight",
+  "facts_path": "visual_facts/20141116_164112_787_937/facts.json"
+}

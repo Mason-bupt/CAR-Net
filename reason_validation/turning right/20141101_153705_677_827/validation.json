@@ -1,0 +1,29 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the vehicle is following the road curvature",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "in",
+          "value": [
+            "left_curve",
+            "right_curve"
+          ]
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_any": []
+  },
+  "proxy_definition": "A curved road is visible; the camera vehicle's maneuver is not used as evidence.",
+  "sample_id": "20141101_153705_677_827",
+  "category": "turning right",
+  "original_reason": "the vehicle is following the road curvature",
+  "facts_path": "visual_facts/20141101_153705_677_827/facts.json"
+}

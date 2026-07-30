@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "20141220_152539_1_64",
+  "facts": {
+    "sample_observability": {
+      "value": "adequate",
+      "note": "All frames show clear visibility of the road, intersection, and surrounding environment."
+    },
+    "road_type": {
+      "value": "intersection",
+      "note": "The scene clearly shows a road intersection with crosswalks and traffic lights."
+    },
+    "intersection_visible": {
+      "value": true,
+      "note": "An intersection is visibly present ahead of the camera vehicle."
+    },
+    "intersection_approach_state": {
+      "value": "approaching",
+      "note": "The camera vehicle is moving toward the intersection, as seen in the progression of frames."
+    },
+    "road_geometry": {
+      "value": "straight",
+      "note": "The drivable road ahead appears straight, leading to the intersection."
+    },
+    "forward_lane_continues": {
+      "value": true,
+      "note": "The current forward lane is visibly continuous ahead."
+    },
+    "current_lane_visibility": {
+      "value": "adequate",
+      "note": "The current lane region is clearly visible and unobstructed."
+    },
+    "left_lane_visibility": {
+      "value": "adequate",
+      "note": "A lane is visibly present to the left of the current lane."
+    },
+    "right_lane_visibility": {
+      "value": "adequate",
+      "note": "A lane is visibly present to the right of the current lane."
+    },
+    "current_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles are visible in the current lane."
+    },
+    "left_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles are visible in the left lane."
+    },
+    "right_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles are visible in the right lane."
+    },
+    "current_lane_traffic_density": {
+      "value": "none",
+      "note": "No vehicles are visible in the current lane."
+    },
+    "left_lane_traffic_density": {
+      "value": "none",
+      "note": "No vehicles are visible in the left lane."
+    },
+    "right_lane_traffic_density": {
+      "value": "none",
+      "note": "No vehicles are visible in the right lane."
+    },
+    "lane_marking_direction": {
+      "value": "none",
+      "note": "No lane markings indicating direction (e.g., arrows) are visible."
+    },
+    "left_turn_lane_visible": {
+      "value": false,
+      "note": "No designated left-turn lane is visibly identifiable."
+    },
+    "right_turn_lane_visible": {
+      "value": false,
+      "note": "No designated right-turn lane is visibly identifiable."
+    },
+    "traffic_light_visible": {
+      "value": true,
+      "note": "A relevant traffic light is visible at the intersection."
+    },
+    "traffic_light_state": {
+      "value": "green",
+      "note": "The traffic light is green in the initial frames."
+    },
+    "traffic_light_transition": {
+      "value": "green_to_yellow",
+      "note": "The traffic light transitions from green to yellow between frames."
+    },
+    "left_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No left-turn arrow is visible at the intersection."
+    },
+    "right_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No right-turn arrow is visible at the intersection."
+    },
+    "stop_sign_visible": {
+      "value": false,
+      "note": "No stop sign is visible relevant to the road ahead."
+    },
+    "stop_sign_approach_state": {
+      "value": "not_observed",
+      "note": "No stop sign is visible, so no approach state is observed."
+    },
+    "exit_sign_side": {
+      "value": "none",
+      "note": "No highway exit sign is visible."
+    },
+    "exit_ramp_side": {
+      "value": "none",
+      "note": "No exit ramp is visible."
+    },
+    "exit_approach_state": {
+      "value": "not_observed",
+      "note": "No exit sign or ramp is visible, so no approach state is observed."
+    },
+    "front_vehicle_present": {
+      "value": false,
+      "note": "No lead vehicle is visible in the current lane."
+    },
+    "front_vehicle_relative_motion": {
+      "value": "unknown",
+      "note": "No front vehicle is present, so relative motion cannot be determined."
+    },
+    "front_vehicle_motion_state": {
+      "value": "unknown",
+      "note": "No front vehicle is present, so motion state cannot be determined."
+    },
+    "left_lane_flow_relative_to_current": {
+      "value": "unknown",
+      "note": "No vehicles are visible in either lane, so flow relative to current lane cannot be determined."
+    },
+    "right_lane_flow_relative_to_current": {
+      "value": "unknown",
+      "note": "No vehicles are visible in either lane, so flow relative to current lane cannot be determined."
+    },
+    "traffic_flow_state": {
+      "value": "steady",
+      "note": "Traffic flow appears steady as the vehicle approaches the intersection."
+    },
+    "crosswalk_pedestrians_present": {
+      "value": true,
+      "note": "Pedestrians are visibly present in the crosswalk ahead."
+    },
+    "merging_traffic_side": {
+      "value": "none",
+      "note": "No merging traffic is visible from any side."
+    }
+  },
+  "normalization_changes": [
+    "intersection_visible: string true -> boolean true",
+    "forward_lane_continues: string true -> boolean true",
+    "left_turn_lane_visible: string false -> boolean false",
+    "right_turn_lane_visible: string false -> boolean false",
+    "traffic_light_visible: string true -> boolean true",
+    "stop_sign_visible: string false -> boolean false",
+    "front_vehicle_present: string false -> boolean false",
+    "crosswalk_pedestrians_present: string true -> boolean true"
+  ],
+  "status": "complete"
+}

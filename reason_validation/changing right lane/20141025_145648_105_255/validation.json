@@ -1,0 +1,55 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the driver is approaching an exit ramp",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "exit_approach_state",
+          "op": "eq",
+          "value": "approaching"
+        },
+        "observed": "approaching"
+      }
+    ],
+    "required_any": [
+      [
+        {
+          "state": "true",
+          "condition": {
+            "fact": "exit_sign_side",
+            "op": "in",
+            "value": [
+              "left",
+              "right",
+              "both"
+            ]
+          },
+          "observed": "left"
+        },
+        {
+          "state": "true",
+          "condition": {
+            "fact": "exit_ramp_side",
+            "op": "in",
+            "value": [
+              "left",
+              "right",
+              "both"
+            ]
+          },
+          "observed": "left"
+        }
+      ]
+    ]
+  },
+  "proxy_definition": "An exit sign or ramp is visible and its temporal state is approaching.",
+  "sample_id": "20141025_145648_105_255",
+  "category": "changing right lane",
+  "original_reason": "the driver is approaching an exit ramp",
+  "facts_path": "visual_facts/20141025_145648_105_255/facts.json"
+}

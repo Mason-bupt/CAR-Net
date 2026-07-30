@@ -1,0 +1,52 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_alternative_false",
+  "reason": "an exit is approaching on the right",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "exit_approach_state",
+          "op": "eq",
+          "value": "approaching"
+        },
+        "observed": "approaching"
+      }
+    ],
+    "required_any": [
+      [
+        {
+          "state": "false",
+          "condition": {
+            "fact": "exit_sign_side",
+            "op": "in",
+            "value": [
+              "right",
+              "both"
+            ]
+          },
+          "observed": "left"
+        },
+        {
+          "state": "false",
+          "condition": {
+            "fact": "exit_ramp_side",
+            "op": "in",
+            "value": [
+              "right",
+              "both"
+            ]
+          },
+          "observed": "left"
+        }
+      ]
+    ]
+  },
+  "sample_id": "20141220_135739_591_741",
+  "category": "changing left lane",
+  "original_reason": "an exit is approaching on the right",
+  "facts_path": "visual_facts/20141220_135739_591_741/facts.json"
+}

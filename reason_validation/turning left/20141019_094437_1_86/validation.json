@@ -1,0 +1,34 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the road is clear of obstacles",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_obstacle_level",
+          "op": "eq",
+          "value": "none"
+        },
+        "observed": "none"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141019_094437_1_86",
+  "category": "turning left",
+  "original_reason": "the road is clear of obstacles",
+  "facts_path": "visual_facts/20141019_094437_1_86/facts.json"
+}

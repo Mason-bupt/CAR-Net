@@ -1,0 +1,25 @@
+{
+  "verdict": "fail",
+  "code": "explicit_contradiction",
+  "reason": "the lane markings indicate a left turn",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "lane_marking_direction",
+          "op": "eq",
+          "value": "right"
+        },
+        "observed": "right"
+      }
+    ],
+    "required_all": [],
+    "required_any": []
+  },
+  "sample_id": "20141123_153324_15_164",
+  "category": "turning left",
+  "original_reason": "the lane markings indicate a left turn",
+  "facts_path": "visual_facts/20141123_153324_15_164/facts.json"
+}

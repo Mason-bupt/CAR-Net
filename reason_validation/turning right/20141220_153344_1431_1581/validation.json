@@ -1,0 +1,35 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the road curves to the right",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "eq",
+          "value": "left_curve"
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "eq",
+          "value": "right_curve"
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_153344_1431_1581",
+  "category": "turning right",
+  "original_reason": "the road curves to the right",
+  "facts_path": "visual_facts/20141220_153344_1431_1581/facts.json"
+}

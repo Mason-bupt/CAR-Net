@@ -1,0 +1,13 @@
+{
+  "sample_id": "20141105_134732_1362_1512",
+  "category": "turning left",
+  "original_reason": "the traffic light has changed from red to green",
+  "verdict": "abstain",
+  "code": "invalid_facts_document",
+  "mode": "direct_visual",
+  "fact_errors": [
+    "stop_sign_approach_state: non-unknown value requires evidence_frames",
+    "exit_approach_state: non-unknown value requires evidence_frames"
+  ],
+  "facts_path": "visual_facts/20141105_134732_1362_1512/facts.json"
+}

@@ -1,0 +1,44 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the left lane is moving faster",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_flow_relative_to_current",
+          "op": "eq",
+          "value": "slower"
+        },
+        "observed": "similar"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_flow_relative_to_current",
+          "op": "eq",
+          "value": "faster"
+        },
+        "observed": "similar"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141019_141730_222_372",
+  "category": "changing left lane",
+  "original_reason": "the left lane is moving faster",
+  "facts_path": "visual_facts/20141019_141730_222_372/facts.json"
+}

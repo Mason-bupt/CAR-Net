@@ -1,0 +1,55 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the left lane has fewer obstacles",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_obstacle_level",
+          "op": "gt_fact",
+          "other_fact": "current_lane_obstacle_level"
+        },
+        "observed": "none",
+        "other_observed": "none"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_obstacle_level",
+          "op": "lt_fact",
+          "other_fact": "current_lane_obstacle_level"
+        },
+        "observed": "none",
+        "other_observed": "none"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_165401_1241_1391",
+  "category": "changing left lane",
+  "original_reason": "the left lane has fewer obstacles",
+  "facts_path": "visual_facts/20141220_165401_1241_1391/facts.json"
+}

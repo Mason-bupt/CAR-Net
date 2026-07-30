@@ -1,0 +1,28 @@
+{
+  "verdict": "fail",
+  "code": "explicit_contradiction",
+  "reason": "the traffic light is green",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "traffic_light_state",
+          "op": "in",
+          "value": [
+            "red",
+            "yellow"
+          ]
+        },
+        "observed": "red"
+      }
+    ],
+    "required_all": [],
+    "required_any": []
+  },
+  "sample_id": "20141220_154350_385_535",
+  "category": "turning left",
+  "original_reason": "the traffic light is green",
+  "facts_path": "visual_facts/20141220_154350_385_535/facts.json"
+}
