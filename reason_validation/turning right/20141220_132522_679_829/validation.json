@@ -1,0 +1,25 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the traffic light has turned green",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "traffic_light_transition",
+          "op": "eq",
+          "value": "red_to_green"
+        },
+        "observed": "none_observed"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_132522_679_829",
+  "category": "turning right",
+  "original_reason": "the traffic light has turned green",
+  "facts_path": "visual_facts/20141220_132522_679_829/facts.json"
+}

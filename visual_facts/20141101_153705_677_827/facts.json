@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "20141101_153705_677_827",
+  "facts": {
+    "sample_observability": {
+      "value": "adequate",
+      "note": "Consistent visibility of parking garage environment across frames"
+    },
+    "road_type": {
+      "value": "other",
+      "note": "Indoor parking garage structure visible"
+    },
+    "intersection_visible": {
+      "value": false,
+      "note": "No intersection visible in parking garage"
+    },
+    "intersection_approach_state": {
+      "value": "not_observed",
+      "note": "No intersection present to approach"
+    },
+    "road_geometry": {
+      "value": "straight",
+      "note": "Lane appears straight in parking garage"
+    },
+    "forward_lane_continues": {
+      "value": true,
+      "note": "Lane extends forward in parking garage"
+    },
+    "current_lane_visibility": {
+      "value": "adequate",
+      "note": "Current lane clearly visible in parking garage"
+    },
+    "left_lane_visibility": {
+      "value": "adequate",
+      "note": "Left lane visible in parking garage"
+    },
+    "right_lane_visibility": {
+      "value": "adequate",
+      "note": "Right lane visible in parking garage"
+    },
+    "current_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in current lane"
+    },
+    "left_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in left lane"
+    },
+    "right_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in right lane"
+    },
+    "current_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse vehicle presence in current lane"
+    },
+    "left_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse vehicle presence in left lane"
+    },
+    "right_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse vehicle presence in right lane"
+    },
+    "lane_marking_direction": {
+      "value": "none",
+      "note": "No directional lane markings visible"
+    },
+    "left_turn_lane_visible": {
+      "value": false,
+      "note": "No designated left-turn lane visible"
+    },
+    "right_turn_lane_visible": {
+      "value": false,
+      "note": "No designated right-turn lane visible"
+    },
+    "traffic_light_visible": {
+      "value": false,
+      "note": "No traffic lights visible in parking garage"
+    },
+    "traffic_light_state": {
+      "value": "unknown",
+      "note": "No traffic lights present"
+    },
+    "traffic_light_transition": {
+      "value": "none_observed",
+      "note": "No traffic lights to observe transitions"
+    },
+    "left_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No left-turn arrow visible"
+    },
+    "right_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No right-turn arrow visible"
+    },
+    "stop_sign_visible": {
+      "value": false,
+      "note": "No stop signs visible in parking garage"
+    },
+    "stop_sign_approach_state": {
+      "value": "not_observed",
+      "note": "No stop signs present to approach"
+    },
+    "exit_sign_side": {
+      "value": "none",
+      "note": "No exit signs visible in parking garage"
+    },
+    "exit_ramp_side": {
+      "value": "none",
+      "note": "No exit ramps visible in parking garage"
+    },
+    "exit_approach_state": {
+      "value": "not_observed",
+      "note": "No exit ramps present to approach"
+    },
+    "front_vehicle_present": {
+      "value": true,
+      "note": "Blue vehicle visible ahead in current lane"
+    },
+    "front_vehicle_relative_motion": {
+      "value": "stopped",
+      "note": "Front vehicle stationary across frames"
+    },
+    "front_vehicle_motion_state": {
+      "value": "stopped",
+      "note": "Front vehicle remains stationary"
+    },
+    "left_lane_flow_relative_to_current": {
+      "value": "unknown",
+      "note": "Insufficient traffic in left lane for comparison"
+    },
+    "right_lane_flow_relative_to_current": {
+      "value": "unknown",
+      "note": "Insufficient traffic in right lane for comparison"
+    },
+    "traffic_flow_state": {
+      "value": "stopped",
+      "note": "All visible vehicles stationary"
+    },
+    "crosswalk_pedestrians_present": {
+      "value": false,
+      "note": "No pedestrians visible in crosswalks"
+    },
+    "merging_traffic_side": {
+      "value": "none",
+      "note": "No merging traffic observed"
+    }
+  },
+  "normalization_changes": [
+    "intersection_visible: string false -> boolean false",
+    "forward_lane_continues: string true -> boolean true",
+    "left_turn_lane_visible: string false -> boolean false",
+    "right_turn_lane_visible: string false -> boolean false",
+    "traffic_light_visible: string false -> boolean false",
+    "stop_sign_visible: string false -> boolean false",
+    "front_vehicle_present: string true -> boolean true",
+    "crosswalk_pedestrians_present: string false -> boolean false"
+  ],
+  "status": "complete"
+}

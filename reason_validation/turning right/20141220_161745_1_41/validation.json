@@ -1,0 +1,38 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the driver is navigating the intersection",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "intersection_visible",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "intersection_approach_state",
+          "op": "in",
+          "value": [
+            "at_intersection",
+            "passing_through"
+          ]
+        },
+        "observed": "approaching"
+      }
+    ],
+    "required_any": []
+  },
+  "proxy_definition": "The camera vehicle is at or passing through a visible intersection; no goal is inferred.",
+  "sample_id": "20141220_161745_1_41",
+  "category": "turning right",
+  "original_reason": "the driver is navigating the intersection",
+  "facts_path": "visual_facts/20141220_161745_1_41/facts.json"
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "20141220_152740_705_855",
+  "facts": {
+    "sample_observability": {
+      "value": "adequate",
+      "note": "All frames show clear visibility of the road, vehicles, and surroundings."
+    },
+    "road_type": {
+      "value": "urban_road",
+      "note": "Urban buildings and street layout are visible."
+    },
+    "intersection_visible": {
+      "value": true,
+      "note": "Intersection with cross streets and stop signs becomes visible."
+    },
+    "intersection_approach_state": {
+      "value": "approaching",
+      "note": "Vehicle is moving toward the intersection."
+    },
+    "road_geometry": {
+      "value": "straight",
+      "note": "Road ahead is straight with no visible curves."
+    },
+    "forward_lane_continues": {
+      "value": true,
+      "note": "Current lane extends forward without obstruction."
+    },
+    "current_lane_visibility": {
+      "value": "adequate",
+      "note": "Current lane is clearly visible."
+    },
+    "left_lane_visibility": {
+      "value": "adequate",
+      "note": "Left lane is visible and adjacent to the current lane."
+    },
+    "right_lane_visibility": {
+      "value": "adequate",
+      "note": "Right lane is visible and adjacent to the current lane."
+    },
+    "current_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in the current lane."
+    },
+    "left_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in the left lane."
+    },
+    "right_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles in the right lane."
+    },
+    "current_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in the current lane."
+    },
+    "left_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in the left lane."
+    },
+    "right_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in the right lane."
+    },
+    "lane_marking_direction": {
+      "value": "straight",
+      "note": "Lane markings indicate straight travel."
+    },
+    "left_turn_lane_visible": {
+      "value": false,
+      "note": "No designated left-turn lane visible."
+    },
+    "right_turn_lane_visible": {
+      "value": false,
+      "note": "No designated right-turn lane visible."
+    },
+    "traffic_light_visible": {
+      "value": false,
+      "note": "No traffic lights visible."
+    },
+    "traffic_light_state": {
+      "value": "unknown",
+      "note": "No traffic lights visible."
+    },
+    "traffic_light_transition": {
+      "value": "none_observed",
+      "note": "No traffic light transitions observed."
+    },
+    "left_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No left-turn arrow visible."
+    },
+    "right_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No right-turn arrow visible."
+    },
+    "stop_sign_visible": {
+      "value": true,
+      "note": "Stop sign visible at the intersection."
+    },
+    "stop_sign_approach_state": {
+      "value": "approaching",
+      "note": "Vehicle is approaching the stop sign."
+    },
+    "exit_sign_side": {
+      "value": "none",
+      "note": "No exit signs visible."
+    },
+    "exit_ramp_side": {
+      "value": "none",
+      "note": "No exit ramps visible."
+    },
+    "exit_approach_state": {
+      "value": "not_observed",
+      "note": "No exit approach observed."
+    },
+    "front_vehicle_present": {
+      "value": true,
+      "note": "Front vehicle visible in the current lane."
+    },
+    "front_vehicle_relative_motion": {
+      "value": "similar",
+      "note": "Front vehicle moves at similar speed to the camera vehicle."
+    },
+    "front_vehicle_motion_state": {
+      "value": "steady",
+      "note": "Front vehicle maintains steady motion."
+    },
+    "left_lane_flow_relative_to_current": {
+      "value": "similar",
+      "note": "Left lane traffic flows at similar speed to the current lane."
+    },
+    "right_lane_flow_relative_to_current": {
+      "value": "similar",
+      "note": "Right lane traffic flows at similar speed to the current lane."
+    },
+    "traffic_flow_state": {
+      "value": "steady",
+      "note": "Overall traffic flow is steady."
+    },
+    "crosswalk_pedestrians_present": {
+      "value": false,
+      "note": "No pedestrians visible in crosswalks."
+    },
+    "merging_traffic_side": {
+      "value": "none",
+      "note": "No merging traffic observed."
+    }
+  },
+  "normalization_changes": [
+    "intersection_visible: string true -> boolean true",
+    "forward_lane_continues: string true -> boolean true",
+    "left_turn_lane_visible: string false -> boolean false",
+    "right_turn_lane_visible: string false -> boolean false",
+    "traffic_light_visible: string false -> boolean false",
+    "stop_sign_visible: string true -> boolean true",
+    "front_vehicle_present: string true -> boolean true",
+    "crosswalk_pedestrians_present: string false -> boolean false"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the traffic flow is steady",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "traffic_flow_state",
+          "op": "eq",
+          "value": "steady"
+        },
+        "observed": "steady"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141019_164041_1433_1583",
+  "category": "going straight",
+  "original_reason": "the traffic flow is steady",
+  "facts_path": "visual_facts/20141019_164041_1433_1583/facts.json"
+}

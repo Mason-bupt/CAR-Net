@@ -1,0 +1,13 @@
+{
+  "sample_id": "20141107_133841_500_650",
+  "category": "changing right lane",
+  "original_reason": "the right lane is clear",
+  "verdict": "abstain",
+  "code": "invalid_facts_document",
+  "mode": "direct_visual",
+  "fact_errors": [
+    "stop_sign_approach_state: non-unknown value requires evidence_frames",
+    "exit_approach_state: non-unknown value requires evidence_frames"
+  ],
+  "facts_path": "visual_facts/20141107_133841_500_650/facts.json"
+}

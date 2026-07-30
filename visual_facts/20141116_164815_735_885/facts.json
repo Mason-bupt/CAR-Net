@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "20141116_164815_735_885",
+  "facts": {
+    "sample_observability": {
+      "value": "adequate",
+      "note": "Continuous forward-facing view of the road and surroundings with clear timestamps"
+    },
+    "road_type": {
+      "value": "highway",
+      "note": "Multi-lane road with yellow center line and rural setting"
+    },
+    "intersection_visible": {
+      "value": false,
+      "note": "No intersections visible in the forward view"
+    },
+    "intersection_approach_state": {
+      "value": "not_observed",
+      "note": "No intersection is present to approach"
+    },
+    "road_geometry": {
+      "value": "right_curve",
+      "note": "Road curves to the right in the forward view"
+    },
+    "forward_lane_continues": {
+      "value": true,
+      "note": "Forward lane is clearly visible and continues ahead"
+    },
+    "current_lane_visibility": {
+      "value": "adequate",
+      "note": "Current lane is fully visible and unobstructed"
+    },
+    "left_lane_visibility": {
+      "value": "adequate",
+      "note": "Left lane is visible and adjacent to the current lane"
+    },
+    "right_lane_visibility": {
+      "value": "adequate",
+      "note": "Right lane is visible and adjacent to the current lane"
+    },
+    "current_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles present in the current lane"
+    },
+    "left_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles present in the left lane"
+    },
+    "right_lane_obstacle_level": {
+      "value": "none",
+      "note": "No obstacles present in the right lane"
+    },
+    "current_lane_traffic_density": {
+      "value": "none",
+      "note": "No vehicles present in the current lane"
+    },
+    "left_lane_traffic_density": {
+      "value": "none",
+      "note": "No vehicles present in the left lane"
+    },
+    "right_lane_traffic_density": {
+      "value": "none",
+      "note": "No vehicles present in the right lane"
+    },
+    "lane_marking_direction": {
+      "value": "straight",
+      "note": "Lane markings indicate straight travel direction"
+    },
+    "left_turn_lane_visible": {
+      "value": false,
+      "note": "No designated left-turn lane is visible"
+    },
+    "right_turn_lane_visible": {
+      "value": false,
+      "note": "No designated right-turn lane is visible"
+    },
+    "traffic_light_visible": {
+      "value": false,
+      "note": "No traffic lights are visible in the scene"
+    },
+    "traffic_light_state": {
+      "value": "unknown",
+      "note": "No traffic lights visible to determine state"
+    },
+    "traffic_light_transition": {
+      "value": "none_observed",
+      "note": "No traffic light transitions observed"
+    },
+    "left_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No left-turn arrow visible"
+    },
+    "right_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No right-turn arrow visible"
+    },
+    "stop_sign_visible": {
+      "value": false,
+      "note": "No stop signs visible in the scene"
+    },
+    "stop_sign_approach_state": {
+      "value": "not_observed",
+      "note": "No stop sign is present to approach"
+    },
+    "exit_sign_side": {
+      "value": "none",
+      "note": "No exit signs visible"
+    },
+    "exit_ramp_side": {
+      "value": "none",
+      "note": "No exit ramps visible"
+    },
+    "exit_approach_state": {
+      "value": "not_observed",
+      "note": "No exit is present to approach"
+    },
+    "front_vehicle_present": {
+      "value": false,
+      "note": "No front vehicle visible in the current lane"
+    },
+    "front_vehicle_relative_motion": {
+      "value": "unknown",
+      "note": "No front vehicle present to determine relative motion"
+    },
+    "front_vehicle_motion_state": {
+      "value": "unknown",
+      "note": "No front vehicle present to determine motion state"
+    },
+    "left_lane_flow_relative_to_current": {
+      "value": "unknown",
+      "note": "No vehicles present to determine relative flow"
+    },
+    "right_lane_flow_relative_to_current": {
+      "value": "unknown",
+      "note": "No vehicles present to determine relative flow"
+    },
+    "traffic_flow_state": {
+      "value": "steady",
+      "note": "No traffic present, maintaining steady motion"
+    },
+    "crosswalk_pedestrians_present": {
+      "value": false,
+      "note": "No crosswalk or pedestrians visible"
+    },
+    "merging_traffic_side": {
+      "value": "none",
+      "note": "No merging traffic observed"
+    }
+  },
+  "normalization_changes": [
+    "intersection_visible: string false -> boolean false",
+    "forward_lane_continues: string true -> boolean true",
+    "left_turn_lane_visible: string false -> boolean false",
+    "right_turn_lane_visible: string false -> boolean false",
+    "traffic_light_visible: string false -> boolean false",
+    "stop_sign_visible: string false -> boolean false",
+    "front_vehicle_present: string false -> boolean false",
+    "crosswalk_pedestrians_present: string false -> boolean false"
+  ],
+  "status": "complete"
+}

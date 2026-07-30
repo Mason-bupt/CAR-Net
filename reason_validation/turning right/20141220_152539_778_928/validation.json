@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the driver is yielding to pedestrians",
+  "mode": "observable_proxy",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "crosswalk_pedestrians_present",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      }
+    ],
+    "required_any": []
+  },
+  "proxy_definition": "Pedestrians are visibly present in or entering a crosswalk ahead; driver intent is not inferred.",
+  "sample_id": "20141220_152539_778_928",
+  "category": "turning right",
+  "original_reason": "the driver is yielding to pedestrians",
+  "facts_path": "visual_facts/20141220_152539_778_928/facts.json"
+}

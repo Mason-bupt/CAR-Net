@@ -1,0 +1,34 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_condition_false",
+  "reason": "the vehicle is approaching a stop sign",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "stop_sign_visible",
+          "op": "eq",
+          "value": true
+        },
+        "observed": false
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "stop_sign_approach_state",
+          "op": "eq",
+          "value": "approaching"
+        },
+        "observed": "not_observed"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141102_102909_1025_1175",
+  "category": "turning right",
+  "original_reason": "the vehicle is approaching a stop sign",
+  "facts_path": "visual_facts/20141102_102909_1025_1175/facts.json"
+}

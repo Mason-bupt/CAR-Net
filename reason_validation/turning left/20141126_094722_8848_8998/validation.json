@@ -1,0 +1,47 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the traffic light is green",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "traffic_light_state",
+          "op": "in",
+          "value": [
+            "red",
+            "yellow"
+          ]
+        },
+        "observed": "green"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "traffic_light_visible",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "traffic_light_state",
+          "op": "eq",
+          "value": "green"
+        },
+        "observed": "green"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141126_094722_8848_8998",
+  "category": "turning left",
+  "original_reason": "the traffic light is green",
+  "facts_path": "visual_facts/20141126_094722_8848_8998/facts.json"
+}

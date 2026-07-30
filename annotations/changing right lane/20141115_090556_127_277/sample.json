@@ -1,4 +1,4 @@
 {
   "explanation": "The vehicle is traveling on a multi-lane road with clear lane markings, surrounded by trees and a guardrail on the right. A white car approaches from the left lane and passes the ego vehicle. The road appears to be curving slightly to the right, and there are no visible traffic lights, signs, or intersections in the immediate vicinity. The traffic conditions seem light, with no immediate obstacles or hazards.",
-  "reason": "the right lane offers a clearer path"
+  "reason": "the right lane is clear"
 }

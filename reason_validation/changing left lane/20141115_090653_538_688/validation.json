@@ -1,0 +1,78 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_alternative_false",
+  "reason": "the left lane offers a clearer path",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_obstacle_level",
+          "op": "gt_fact",
+          "other_fact": "current_lane_obstacle_level"
+        },
+        "observed": "none",
+        "other_observed": "none"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "left_lane_traffic_density",
+          "op": "gt_fact",
+          "other_fact": "current_lane_traffic_density"
+        },
+        "observed": "low",
+        "other_observed": "low"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "left_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      }
+    ],
+    "required_any": [
+      [
+        {
+          "state": "false",
+          "condition": {
+            "fact": "left_lane_obstacle_level",
+            "op": "lt_fact",
+            "other_fact": "current_lane_obstacle_level"
+          },
+          "observed": "none",
+          "other_observed": "none"
+        },
+        {
+          "state": "false",
+          "condition": {
+            "fact": "left_lane_traffic_density",
+            "op": "lt_fact",
+            "other_fact": "current_lane_traffic_density"
+          },
+          "observed": "low",
+          "other_observed": "low"
+        }
+      ]
+    ]
+  },
+  "sample_id": "20141115_090653_538_688",
+  "category": "changing left lane",
+  "original_reason": "the left lane offers a clearer path",
+  "facts_path": "visual_facts/20141115_090653_538_688/facts.json"
+}

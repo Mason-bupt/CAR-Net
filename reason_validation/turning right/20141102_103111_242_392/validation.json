@@ -1,0 +1,47 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the road ahead is clear",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "current_lane_obstacle_level",
+          "op": "in",
+          "value": [
+            "low",
+            "high"
+          ]
+        },
+        "observed": "none"
+      }
+    ],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_obstacle_level",
+          "op": "eq",
+          "value": "none"
+        },
+        "observed": "none"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141102_103111_242_392",
+  "category": "turning right",
+  "original_reason": "the road ahead is clear",
+  "facts_path": "visual_facts/20141102_103111_242_392/facts.json"
+}

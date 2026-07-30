@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the road geometry is straight",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "eq",
+          "value": "straight"
+        },
+        "observed": "straight"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_134130_1248_1398",
+  "category": "going straight",
+  "original_reason": "the road geometry is straight",
+  "facts_path": "visual_facts/20141220_134130_1248_1398/facts.json"
+}

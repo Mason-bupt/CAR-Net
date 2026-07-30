@@ -1,0 +1,43 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the highway continues straight ahead",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "road_type",
+          "op": "eq",
+          "value": "highway"
+        },
+        "observed": "highway"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "eq",
+          "value": "straight"
+        },
+        "observed": "straight"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "forward_lane_continues",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_163855_1057_1207",
+  "category": "going straight",
+  "original_reason": "the highway continues straight ahead",
+  "facts_path": "visual_facts/20141220_163855_1057_1207/facts.json"
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "20141105_160149_845_995",
+  "category": "turning right",
+  "original_reason": "the vehicle is approaching a stop sign",
+  "verdict": "abstain",
+  "code": "invalid_facts_document",
+  "mode": "direct_visual",
+  "fact_errors": [
+    "stop_sign_approach_state: non-unknown value requires evidence_frames",
+    "exit_approach_state: non-unknown value requires evidence_frames"
+  ],
+  "facts_path": "visual_facts/20141105_160149_845_995/facts.json"
+}

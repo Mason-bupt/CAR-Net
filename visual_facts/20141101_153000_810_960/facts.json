@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "20141101_153000_810_960",
+  "facts": {
+    "sample_observability": {
+      "value": "adequate",
+      "note": "Clear visibility of road, traffic lights, and surroundings across frames"
+    },
+    "road_type": {
+      "value": "urban_road",
+      "note": "Urban street with buildings and traffic lights visible"
+    },
+    "intersection_visible": {
+      "value": true,
+      "note": "Street signs for Margarita Ave and Matadero Ave indicate an intersection"
+    },
+    "intersection_approach_state": {
+      "value": "approaching",
+      "note": "Vehicle moving toward the intersection with visible traffic lights"
+    },
+    "road_geometry": {
+      "value": "straight",
+      "note": "Road ahead appears straight in initial frames"
+    },
+    "forward_lane_continues": {
+      "value": true,
+      "note": "Current lane extends forward in visible frames"
+    },
+    "current_lane_visibility": {
+      "value": "adequate",
+      "note": "Current lane clearly visible ahead"
+    },
+    "left_lane_visibility": {
+      "value": "adequate",
+      "note": "Left lane visible adjacent to current lane"
+    },
+    "right_lane_visibility": {
+      "value": "adequate",
+      "note": "Right lane visible adjacent to current lane"
+    },
+    "current_lane_obstacle_level": {
+      "value": "none",
+      "note": "No visible obstacles in current lane"
+    },
+    "left_lane_obstacle_level": {
+      "value": "none",
+      "note": "No visible obstacles in left lane"
+    },
+    "right_lane_obstacle_level": {
+      "value": "none",
+      "note": "No visible obstacles in right lane"
+    },
+    "current_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in current lane"
+    },
+    "left_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in left lane"
+    },
+    "right_lane_traffic_density": {
+      "value": "low",
+      "note": "Sparse traffic in right lane"
+    },
+    "lane_marking_direction": {
+      "value": "straight",
+      "note": "Lane markings indicate straight travel"
+    },
+    "left_turn_lane_visible": {
+      "value": false,
+      "note": "No designated left-turn lane visible"
+    },
+    "right_turn_lane_visible": {
+      "value": false,
+      "note": "No designated right-turn lane visible"
+    },
+    "traffic_light_visible": {
+      "value": true,
+      "note": "Traffic lights visible above the intersection"
+    },
+    "traffic_light_state": {
+      "value": "green",
+      "note": "Traffic lights showing green in initial frames"
+    },
+    "traffic_light_transition": {
+      "value": "unknown",
+      "note": "No observed transition between traffic light states"
+    },
+    "left_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No left-turn arrow visible on traffic lights"
+    },
+    "right_turn_arrow_state": {
+      "value": "not_visible",
+      "note": "No right-turn arrow visible on traffic lights"
+    },
+    "stop_sign_visible": {
+      "value": false,
+      "note": "No stop sign visible at the intersection"
+    },
+    "stop_sign_approach_state": {
+      "value": "not_observed",
+      "note": "No stop sign present to observe approach state"
+    },
+    "exit_sign_side": {
+      "value": "none",
+      "note": "No highway exit signs visible"
+    },
+    "exit_ramp_side": {
+      "value": "none",
+      "note": "No exit ramps visible"
+    },
+    "exit_approach_state": {
+      "value": "not_observed",
+      "note": "No exit ramp to observe approach state"
+    },
+    "front_vehicle_present": {
+      "value": true,
+      "note": "Vehicle visible ahead in current lane"
+    },
+    "front_vehicle_relative_motion": {
+      "value": "similar",
+      "note": "Front vehicle moving at similar speed to camera vehicle"
+    },
+    "front_vehicle_motion_state": {
+      "value": "steady",
+      "note": "Front vehicle maintaining consistent speed"
+    },
+    "left_lane_flow_relative_to_current": {
+      "value": "similar",
+      "note": "Left lane traffic moving at similar speed to current lane"
+    },
+    "right_lane_flow_relative_to_current": {
+      "value": "similar",
+      "note": "Right lane traffic moving at similar speed to current lane"
+    },
+    "traffic_flow_state": {
+      "value": "steady",
+      "note": "Overall traffic flow is consistent and steady"
+    },
+    "crosswalk_pedestrians_present": {
+      "value": false,
+      "note": "No pedestrians visible in crosswalks"
+    },
+    "merging_traffic_side": {
+      "value": "none",
+      "note": "No merging traffic observed from any side"
+    }
+  },
+  "normalization_changes": [
+    "intersection_visible: string true -> boolean true",
+    "forward_lane_continues: string true -> boolean true",
+    "left_turn_lane_visible: string false -> boolean false",
+    "right_turn_lane_visible: string false -> boolean false",
+    "traffic_light_visible: string true -> boolean true",
+    "stop_sign_visible: string false -> boolean false",
+    "front_vehicle_present: string true -> boolean true",
+    "crosswalk_pedestrians_present: string false -> boolean false"
+  ],
+  "status": "invalid",
+  "validation_errors": [
+    "stop_sign_approach_state: non-unknown value requires evidence_frames",
+    "exit_approach_state: non-unknown value requires evidence_frames"
+  ]
+}

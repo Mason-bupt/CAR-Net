@@ -1,0 +1,34 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the vehicle is following the lead car",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "front_vehicle_present",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "front_vehicle_relative_motion",
+          "op": "eq",
+          "value": "similar"
+        },
+        "observed": "similar"
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141220_131216_1401_1551",
+  "category": "going straight",
+  "original_reason": "the vehicle is following the lead car",
+  "facts_path": "visual_facts/20141220_131216_1401_1551/facts.json"
+}

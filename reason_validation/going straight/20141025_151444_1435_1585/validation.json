@@ -1,0 +1,43 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the lane is open and unobstructed",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_visibility",
+          "op": "eq",
+          "value": "adequate"
+        },
+        "observed": "adequate"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "current_lane_obstacle_level",
+          "op": "eq",
+          "value": "none"
+        },
+        "observed": "none"
+      },
+      {
+        "state": "true",
+        "condition": {
+          "fact": "forward_lane_continues",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141025_151444_1435_1585",
+  "category": "going straight",
+  "original_reason": "the lane is open and unobstructed",
+  "facts_path": "visual_facts/20141025_151444_1435_1585/facts.json"
+}

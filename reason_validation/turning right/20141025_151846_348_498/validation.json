@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "code": "signature_satisfied",
+  "reason": "the vehicle is in a right-turn lane",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [],
+    "required_all": [
+      {
+        "state": "true",
+        "condition": {
+          "fact": "right_turn_lane_visible",
+          "op": "eq",
+          "value": true
+        },
+        "observed": true
+      }
+    ],
+    "required_any": []
+  },
+  "sample_id": "20141025_151846_348_498",
+  "category": "turning right",
+  "original_reason": "the vehicle is in a right-turn lane",
+  "facts_path": "visual_facts/20141025_151846_348_498/facts.json"
+}

@@ -1,0 +1,64 @@
+{
+  "verdict": "fail",
+  "code": "observed_required_alternative_false",
+  "reason": "the road geometry requires a right turn",
+  "mode": "direct_visual",
+  "audit": {
+    "contradictions": [
+      {
+        "state": "false",
+        "condition": {
+          "fact": "road_geometry",
+          "op": "eq",
+          "value": "left_curve"
+        },
+        "observed": "straight"
+      },
+      {
+        "state": "false",
+        "condition": {
+          "fact": "lane_marking_direction",
+          "op": "eq",
+          "value": "left"
+        },
+        "observed": "none"
+      }
+    ],
+    "required_all": [],
+    "required_any": [
+      [
+        {
+          "state": "false",
+          "condition": {
+            "fact": "road_geometry",
+            "op": "eq",
+            "value": "right_curve"
+          },
+          "observed": "straight"
+        },
+        {
+          "state": "false",
+          "condition": {
+            "fact": "lane_marking_direction",
+            "op": "eq",
+            "value": "right"
+          },
+          "observed": "none"
+        },
+        {
+          "state": "false",
+          "condition": {
+            "fact": "right_turn_lane_visible",
+            "op": "eq",
+            "value": true
+          },
+          "observed": false
+        }
+      ]
+    ]
+  },
+  "sample_id": "20141220_152539_1_64",
+  "category": "turning right",
+  "original_reason": "the road geometry requires a right turn",
+  "facts_path": "visual_facts/20141220_152539_1_64/facts.json"
+}
