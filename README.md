@@ -1,4 +1,6 @@
-# CAR-Net
+# 🚘 CAR-Net
+
+*Reading the road to anticipate driver intent.*
 
 **CAR-Net: Efficient Contextual Rationale Distillation via Hierarchical Cross-Modal Fusion for Driver Intention Prediction**
 
