@@ -1,8 +1,14 @@
-# Road-Camera Intention Rationale and Evidence Annotations
+# CAR-Net
 
-This repository provides sample-level rationale annotations, structured visual
-facts, and machine-readable verification results for driver intention analysis.
-The release contains 642 samples from five maneuver categories.
+**CAR-Net: Efficient Contextual Rationale Distillation via Hierarchical Cross-Modal Fusion for Driver Intention Prediction**
+
+Jun Ma, Jinpeng Chen, Pei Zhang, Tong Lin, Xidian Wang, and Huan Li
+
+Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27).
+
+This supplementary release contains road-view rationale annotations, structured
+visual facts, and machine-readable verification results for 642 samples across
+five driver maneuver categories.
 
 ## Contents
 
@@ -129,5 +135,13 @@ for annotation_path in Path("annotations").glob("*/*/sample.json"):
 
 ## Citation
 
-If you use this release, please cite the associated CAR-Net work once the final
-citation information is available.
+If you use these annotations, please cite the CAR-Net paper.
+
+```bibtex
+@inproceedings{ma2027carnet,
+  title     = {{CAR-Net}: Efficient Contextual Rationale Distillation via Hierarchical Cross-Modal Fusion for Driver Intention Prediction},
+  author    = {Ma, Jun and Chen, Jinpeng and Zhang, Pei and Lin, Tong and Wang, Xidian and Li, Huan},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
