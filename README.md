@@ -133,6 +133,18 @@ for annotation_path in Path("annotations").glob("*/*/sample.json"):
   causal explanations for driver behavior.
 - Keep directory names and `sample_id` values unchanged when joining records.
 
+## License
+
+The CAR-Net annotations, structured visual facts, and verification results in
+`annotations/`, `visual_facts/`, and `reason_validation/` are licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) to the
+extent that the CAR-Net authors hold the rights to license them. Third-party
+datasets remain subject to their original terms.
+
+When reusing this material, credit the CAR-Net authors, provide a link to the
+[license](https://creativecommons.org/licenses/by/4.0/), and indicate any
+changes. See [Citation](#citation) for the paper reference.
+
 ## Citation
 
 If you use these annotations, please cite the CAR-Net paper.
